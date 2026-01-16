@@ -1,6 +1,6 @@
 import type { TabBar } from '@uni-helper/vite-plugin-uni-pages'
 import type { CustomTabBarItem, NativeTabBarItem } from './types'
-
+// carbon-favorite-filled
 /**
  * tabbar 选择的策略，更详细的介绍见 tabbar.md 文件
  * 0: 'NO_TABBAR' `无 tabbar`
@@ -47,7 +47,7 @@ export const customTabbarList: CustomTabBarItem[] = [
     // 1）在fg-tabbar.vue页面上引入一下并注释掉（见tabbar/index.vue代码第2行）
     // 2）配置到 unocss.config.ts 的 safelist 中
     iconType: 'unocss',
-    icon: 'i-carbon-favorite-filled',
+    icon: 'i-carbon-checkmark-filled',
     // badge: 'dot',
   },
   {

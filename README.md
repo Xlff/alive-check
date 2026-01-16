@@ -1,98 +1,156 @@
 <p align="center">
-  <a href="https://github.com/unibest-tech/unibest">
-    <img width="160" src="./src/static/logo.svg">
-  </a>
+  <img width="120" src="./src/static/logo.png" alt="Alive Check Logo">
 </p>
 
-<h1 align="center">
-  <a href="https://github.com/unibest-tech/unibest" target="_blank">unibest - 最好的 uniapp 开发框架</a>
-</h1>
-
-<div align="center">
-旧仓库 codercup 进不去了，star 也拿不回来，这里也展示一下那个地址的 star.
-
-[![GitHub Repo stars](https://img.shields.io/github/stars/codercup/unibest?style=flat&logo=github)](https://github.com/codercup/unibest)
-[![GitHub forks](https://img.shields.io/github/forks/codercup/unibest?style=flat&logo=github)](https://github.com/codercup/unibest)
-
-</div>
-
-<div align="center">
-
-[![GitHub Repo stars](https://img.shields.io/github/stars/feige996/unibest?style=flat&logo=github)](https://github.com/feige996/unibest)
-[![GitHub forks](https://img.shields.io/github/forks/feige996/unibest?style=flat&logo=github)](https://github.com/feige996/unibest)
-[![star](https://gitee.com/feige996/unibest/badge/star.svg?theme=dark)](https://gitee.com/feige996/unibest/stargazers)
-[![fork](https://gitee.com/feige996/unibest/badge/fork.svg?theme=dark)](https://gitee.com/feige996/unibest/members)
-![node version](https://img.shields.io/badge/node-%3E%3D18-green)
-![pnpm version](https://img.shields.io/badge/pnpm-%3E%3D7.30-green)
-![GitHub package.json version (subfolder of monorepo)](https://img.shields.io/github/package-json/v/feige996/unibest)
-![GitHub License](https://img.shields.io/github/license/feige996/unibest)
-
-</div>
-
-`unibest` —— 最好的 `uniapp` 开发模板，由 `uniapp` + `Vue3` + `Ts` + `Vite5` + `UnoCss` + `wot-ui` + `z-paging` 构成，使用了最新的前端技术栈，无需依靠 `HBuilderX`，通过命令行方式运行 `web`、`小程序` 和 `App`（编辑器推荐 `VSCode`，可选 `webstorm`）。
-
-`unibest` 内置了 `约定式路由`、`layout布局`、`请求封装`、`请求拦截`、`登录拦截`、`UnoCSS`、`i18n多语言` 等基础功能，提供了 `代码提示`、`自动格式化`、`统一配置`、`代码片段` 等辅助功能，让你编写 `uniapp` 拥有 `best` 体验 （ `unibest 的由来`）。
-
-![](https://raw.githubusercontent.com/andreasbm/readme/master/screenshots/lines/rainbow.png)
+<h1 align="center">还活着 (Alive Check)</h1>
 
 <p align="center">
-  <a href="https://unibest.tech/" target="_blank">📖 文档地址(new)</a>
-  <span style="margin:0 10px;">|</span>
-  <a href="https://unibest-tech.github.io/hello-unibest" target="_blank">📱 DEMO 地址</a>
+  <b>一款关注独居人士安全的每日签到应用</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Vue-3.x-4FC08D?logo=vue.js" alt="Vue 3">
+  <img src="https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Uni--App-跨平台-00D8FF" alt="Uni-App">
+  <img src="https://img.shields.io/badge/Pinia-持久化存储-FFD859" alt="Pinia">
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
 </p>
 
 ---
 
-注意旧的地址 [codercup](https://github.com/codercup/unibest) 我进不去了，使用新的 [feige996](https://github.com/feige996/unibest)。PR和 issue 也请使用新地址，否则无法合并。
+## 📖 项目简介
 
-## 平台兼容性
+**还活着 (Alive Check)** 是一款专为独居人士设计的每日签到应用，灵感来源于 iOS 应用「死了么」。通过简单的每日打卡机制，让您的紧急联系人能够了解您的状态，确保您的安全。
 
-| H5  | IOS | 安卓 | 微信小程序 | 字节小程序 | 快手小程序 | 支付宝小程序 | 钉钉小程序 | 百度小程序 |
-| --- | --- | ---- | ---------- | ---------- | ---------- | ------------ | ---------- | ---------- |
-| √   | √   | √    | √          | √          | √          | √            | √          | √          |
+### ✨ 核心功能
 
-注意每种 `UI框架` 支持的平台有所不同，详情请看各 `UI框架` 的官网，也可以看 `unibest` 文档。
+- 🟢 **一键打卡** - 简洁醒目的「我还活着」打卡按钮，配有精美动画效果
+- 📊 **打卡统计** - 实时显示连续打卡天数、总打卡天数
+- 📅 **日历视图** - 可视化查看历史打卡记录
+- 👥 **紧急联系人** - 管理紧急联系人列表，设置通知间隔天数
+- 💾 **本地存储** - 使用 Pinia 持久化存储，数据安全可靠
+- 🌙 **深色主题** - 精心设计的深色界面，护眼舒适
 
-## ⚙️ 环境
+---
 
-- node>=18
-- pnpm>=7.30
-- Vue Official>=2.1.10
-- TypeScript>=5.0
+## 🖼️ 应用截图
 
-## 新版分支 
-- main == base
-- base --> base-i18n
-- base-login --> base-login-i18n
+| 首页打卡 | 日历视图 | 联系人管理 | 个人设置 |
+|:---:|:---:|:---:|:---:|
+| 大号打卡按钮 | 月历打卡记录 | 紧急联系人列表 | 用户配置 |
 
-## &#x1F4C2; 快速开始
+---
 
-执行 `pnpm create unibest` 创建项目
-执行 `pnpm i` 安装依赖
-执行 `pnpm dev` 运行 `H5`
-执行 `pnpm dev:mp` 运行 `微信小程序`
+## 🛠️ 技术栈
 
-## 📦 运行（支持热更新）
+| 技术 | 说明 |
+|------|------|
+| **框架** | Uni-App + Vue 3 |
+| **语言** | TypeScript |
+| **构建工具** | Vite 5 |
+| **状态管理** | Pinia (持久化) |
+| **样式方案** | UnoCSS + SCSS |
+| **代码规范** | ESLint + Prettier |
+| **Git 规范** | Husky + Commitlint |
 
-- web平台： `pnpm dev:h5`, 然后打开 [http://localhost:9000/](http://localhost:9000/)。
-- weixin平台：`pnpm dev:mp` 然后打开微信开发者工具，导入本地文件夹，选择本项目的`dist/dev/mp-weixin` 文件。
-- APP平台：`pnpm dev:app`, 然后打开 `HBuilderX`，导入刚刚生成的`dist/dev/app` 文件夹，选择运行到模拟器(开发时优先使用)，或者运行的安卓/ios基座。(如果是 `安卓` 和 `鸿蒙` 平台，则不用这个方式，可以把整个unibest项目导入到hbx，通过hbx的菜单来运行到对应的平台。)
+---
 
-## 🔗 发布
+## 📁 项目结构
 
-- web平台： `pnpm build:h5`，打包后的文件在 `dist/build/h5`，可以放到web服务器，如nginx运行。如果最终不是放在根目录，可以在 `manifest.config.ts` 文件的 `h5.router.base` 属性进行修改。
-- weixin平台：`pnpm build:mp`, 打包后的文件在 `dist/build/mp-weixin`，然后通过微信开发者工具导入，并点击右上角的“上传”按钮进行上传。
-- APP平台：`pnpm build:app`, 然后打开 `HBuilderX`，导入刚刚生成的`dist/build/app` 文件夹，选择发行 - APP云打包。(如果是 `安卓` 和 `鸿蒙` 平台，则不用这个方式，可以把整个unibest项目导入到hbx，通过hbx的菜单来发行到对应的平台。)
+```
+src/
+├── api/                  # API 接口定义
+├── components/           # 公共组件
+├── hooks/                # 自定义 Hooks
+├── http/                 # 网络请求封装
+├── layouts/              # 页面布局
+├── pages/                # 页面文件
+│   ├── index/            # 首页（打卡）
+│   ├── calendar/         # 日历页
+│   ├── contacts/         # 联系人页
+│   └── me/               # 我的页面
+├── router/               # 路由配置
+├── static/               # 静态资源
+├── store/                # 状态管理
+│   ├── checkin.ts        # 打卡状态
+│   ├── contacts.ts       # 联系人状态
+│   └── user.ts           # 用户状态
+├── style/                # 全局样式
+├── tabbar/               # 底部导航栏
+└── utils/                # 工具函数
+```
+
+---
+
+## 🚀 快速开始
+
+### 环境要求
+
+- **Node.js** >= 18
+- **pnpm** >= 7.30
+- **VS Code** (推荐) + Vue Official 插件
+
+### 安装与运行
+
+```bash
+# 安装依赖
+pnpm install
+
+# 运行 H5 开发环境
+pnpm dev
+
+# 运行微信小程序
+pnpm dev:mp
+
+# 运行 APP
+pnpm dev:app
+```
+
+### 构建发布
+
+```bash
+# 构建 H5
+pnpm build:h5
+
+# 构建微信小程序
+pnpm build:mp
+
+# 构建 APP
+pnpm build:app
+```
+
+---
+
+## 📱 平台兼容性
+
+| H5 | iOS | Android | 微信小程序 | 其他小程序 |
+|:---:|:---:|:---:|:---:|:---:|
+| ✅ | ✅ | ✅ | ✅ | ✅ |
+
+---
+
+## 🎨 设计理念
+
+### 视觉设计
+
+- **深色主题**: 采用深蓝渐变背景 (`#1a1a2e` → `#16213e` → `#0f3460`)
+- **主色调**: 活力绿色 (`#00ff88`)，象征生命与活力
+- **玻璃拟态**: 半透明卡片配合模糊效果，现代感十足
+
+### 交互体验
+
+- **触感反馈**: 打卡成功时触发设备震动
+- **动画效果**: 按钮波纹动画、成功弹跳动画
+- **状态可视化**: 周打卡状态一目了然
+
+---
 
 ## 📄 License
 
-[MIT](https://opensource.org/license/mit/)
+[MIT](./LICENSE) © 2025
 
-Copyright (c) 2025 菲鸽
+---
 
-## 捐赠
-
-<p align='center'>
-<img alt="special sponsor appwrite" src="https://oss.laf.run/ukw0y1-site/pay/wepay.png" height="330" style="display:inline-block; height:330px;">
-<img alt="special sponsor appwrite" src="https://oss.laf.run/ukw0y1-site/pay/alipay.jpg" height="330" style="display:inline-block; height:330px; margin-left:10px;">
+<p align="center">
+  <b>让每一天的「我还活着」成为一份安心 💚</b>
 </p>

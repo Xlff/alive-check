@@ -71,7 +71,25 @@ export default defineConfig({
     },
   ],
   // 动态图标需要在这里配置，或者写在vue页面中注释掉
-  safelist: ['i-carbon-code', 'i-carbon-home', 'i-carbon-user'],
+  // Tabbar 图标 + 页面中使用的图标
+  safelist: [
+    // Tabbar 图标
+    'i-carbon-checkmark-filled', // 打卡
+    'i-carbon-calendar', // 日历
+    'i-carbon-user-multiple', // 联系人
+    'i-carbon-user', // 我的
+    // 页面中使用的图标
+    'i-carbon-code',
+    'i-carbon-home',
+    'i-carbon-warning',
+    'i-carbon-warning-alt',
+    'i-carbon-add',
+    'i-carbon-close',
+    'i-carbon-edit',
+    'i-carbon-trash-can',
+    'i-carbon-chevron-left',
+    'i-carbon-chevron-right',
+  ],
   rules: [
     [
       'p-safe',
